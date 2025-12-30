@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{% endblock %}</title>
+  <!-- <link rel="shortcut icon" type="x-icon" href="{{ url_for('static', filename='') }}"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/global_styles.css') }}">
+  <script defer src="{{ url_for('static', filename='js/global_scripts.js') }}"></script>
+  {% block blueprint_styles %}  {% endblock %}
+  {% block blueprint_script %}  {% endblock %}
+  {% block external_files %}  {% endblock %}
+</head>
+<body>
+  {% block header %}{% endblock %}
+  {% block content %}{% endblock %}
+  {% block footer %}{% endblock %}
+</body>
+</html>
